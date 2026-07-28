@@ -1,1 +1,2 @@
-pywxdump>=3.1.0
+# The Python pipeline uses only the standard library.
+# Chat extraction requires the external wx-cli; see README.md.

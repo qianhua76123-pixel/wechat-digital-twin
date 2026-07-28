@@ -34,6 +34,11 @@ data/output/*
 !data/cleaned/.gitkeep
 !data/output/.gitkeep
 
+# wx-cli may write sensitive initialization files in the working directory
+/config.json
+/all_keys.json
+/decrypted/
+
 # IDE
 .vscode/
 .idea/

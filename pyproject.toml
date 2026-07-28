@@ -3,15 +3,17 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "wechat-digital-twin"
-version = "1.0.0"
-description = "Extract your WeChat chat history, distill personality patterns, and generate a personal AI digital twin skill"
+name = "distill-ex-girlfriend"
+version = "2.0.0"
+description = "Create a digital twin of a selected WeChat contact from local private-chat history"
 readme = "README.md"
-license = {text = "MIT"}
+license = "MIT"
 requires-python = ">=3.9"
 dependencies = [
-    "pywxdump>=3.1.0",
 ]
+
+[tool.setuptools]
+packages = ["scripts"]
 
 [project.scripts]
 wechat-export = "scripts.export_chat:main"
