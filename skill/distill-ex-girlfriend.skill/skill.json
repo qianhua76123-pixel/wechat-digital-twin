@@ -1,0 +1,14 @@
+{
+  "name": "distill-ex-girlfriend",
+  "description": "A clearly disclosed AI simulation distilled from one selected WeChat contact's private-chat messages.",
+  "version": "2.0.0",
+  "source": "Private WeChat history with one selected contact",
+  "data_stats": {
+    "target_text_messages": 0,
+    "conversation_pairs": 0,
+    "private_sessions": 1,
+    "target_contacts": 1,
+    "median_reply_length": 0,
+    "avg_reply_length": 0
+  }
+}
